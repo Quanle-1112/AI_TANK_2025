@@ -1,0 +1,19 @@
+﻿  main.cpp
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(33,93): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(33,83): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(33,73): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(33,63): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(41,29): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(42,29): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(43,29): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(44,29): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(58,44): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(58,34): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(59,49): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(59,39): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(60,57): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(60,47): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(61,56): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(61,46): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\AI_Template\src\main.cpp(82,35): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  AI_Template.vcxproj -> C:\Users\caida\OneDrive\Máy tính\Pack\Bots\C++\C++Template\2015_Debug\AI_Template.exe
